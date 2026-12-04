@@ -35,6 +35,10 @@ mix:playSound(wav)
 while pb:isPlaying() do sleep(10) end
 ```
 
+## I/O
+
+### *userdata* soup.StringReader(*string* data)
+
 ## Net
 
 ### *userdata* soup.netIntel.getAsByIp(*int|string|userdata* ipAddr)
